@@ -12,7 +12,7 @@ There will be a wrapper for each element allowing implementing an output to file
 
 Undo / Redo will be facilitated through use of the Memento Design Pattern, whilst this may become memory inefficient it is the easiest way to achieve the results in the quickest time.
 
-Clipboard facilities will be limited to operations within in own sphere, i.e. you can cut, copy paste within the app but not necessarily with other apps.  There will be another Graphics Element Group object called clipboard for   this purpose.
+[Clipboard] facilities will be limited to operations within in own sphere, i.e. you can cut, copy paste within the app but not necessarily with other apps.  There will be another Graphics Element Group object called clipboard for   this purpose.
 
 GUI will appear as follows: -
 
