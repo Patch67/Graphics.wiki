@@ -1,3 +1,4 @@
+Graphics Program
 Outline
 App will allow creation of 2D graphics like a simple CAD / drawing program.
 It will be able to run on any OS so I've chosen Python.
