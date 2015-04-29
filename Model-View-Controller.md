@@ -1,14 +1,7 @@
-OK So we've specified our GUI now we need to start responding to it's commands.
+Ok so my MVC separation is nearly complete, I've nearly eliminated all the tkinter specific code to the view class and simply left the control class to house all the program logic.
 
-So when a user selects Save from the menu what do we do?
+I can auto generate the GUI view class from a simple GUI definition file and create the control methods blanks too.
+Then all that is required is for the budding programmer to fill in the command blanks and away they go.
 
-There is a problem here.
+This really would save people a great deal of time.
 
-```
-controller = Controller()
-gui = ...
-model = Model()
-
-
-controller.mainloop()
-```
