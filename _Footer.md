@@ -1,1 +1,1 @@
-# GUIWikiPy
+Re-inventing the wheel since 1967
