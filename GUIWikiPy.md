@@ -8,3 +8,5 @@ The idea of the program is to save days and days of programming and testing by g
 The program is based on the Model View Controller principle simply to separate out the GUI code from the rest of the application. Tkinter handles all user interaction but passes control to command methods for the user to fill in.
 
 Basic operations such as New, Open, Save, Save As and Close are already handled by the application. This leaves the user to get on with their own stuff.
+
+[Release Notes](Release Notes)
