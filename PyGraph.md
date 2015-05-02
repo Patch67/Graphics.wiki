@@ -1,5 +1,4 @@
-Graphics Program
-Outline
+## Introduction
 App will allow creation of 2D graphics like a simple CAD / drawing program.
 It will be able to run on any OS so I've chosen Python.
 
@@ -9,7 +8,7 @@ The application will be based around the Composite Design Pattern used to define
 Line, Circle, Rectangle, Group and Instance.
 The entire model will be a group object from the Graphics Elements class.
 
-There will be a wrapper for each element allowing implementing an output to file method allowing easy export to various graphics file formats; [DXF](), PDF, Gcode, SVG, etc.
+There will be a wrapper for each element allowing implementing an output to file method allowing easy export to various graphics file formats; [DXF](DXF), [PDF](PDF), [Gcode](Gcode), [SVG](SVG), etc.
 
 Undo / Redo will be facilitated through use of the Memento Design Pattern, whilst this may become memory inefficient it is the easiest way to achieve the results in the quickest time.
 
