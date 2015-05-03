@@ -6,7 +6,7 @@ The app will be as generic as possible so where existing classes must be used th
 
 The application will be based around the Composite Design Pattern used to define graphics elements.
 Line, Circle, Rectangle, Group and Instance.
-The entire model will be a group object from the Graphics Elements class.
+The entire model will be a group object from the Graphics Elements class [Graph.py](Graph.py).
 
 There will be a wrapper for each element allowing implementing an output to file method allowing easy export to various graphics file formats; [DXF](DXF), [PDF](PDF), [Gcode](Gcode), [SVG](SVG), etc.
 
