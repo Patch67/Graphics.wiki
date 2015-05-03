@@ -2,7 +2,7 @@
 #### Rapid Application Development (RAD) Tool
 Use your favorite text editor to create a simple GUI config file and you get a working, tested application ready for you to fill out your own commands.
 
-[GUI Wiki synatx](GUI Wiki Syntax)
+[GUI Wiki syntax](GUI Wiki Syntax)
 
 GUIWikiPy is a branch of my Graphics application. It's purpose is to reuse GUI code I have had to write for a my very Graphics application. It uses a very simple text definition file to generate the windows and menus, keyboard shortcuts and toolbars that my application uses. Hence the name GUI Wiki. At present the program will push out Python code based on tkinter. Hence the name GUIWikiPy.
 
