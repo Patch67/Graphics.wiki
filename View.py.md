@@ -1,5 +1,9 @@
 View has a reference to [Controller](Controller.py) so it can send events to it.
 View contains all of the tkinter code.
 tkiner is responsible for setting up te GUI and then starting the GUI.
-Various commands and events are registered and bound.  Command buttons and menus are directly bound to [Controller](Controller) cmd Methods but bound events are bound to View callback methods which then call the [Controller](Controller} cmd methods.
+Various commands and events are registered and bound.  Command buttons and menus are directly bound to [Controller](Controller) cmd Methods but bound events are bound to View callback methods which then call the [Controller](Controller) cmd methods.
+
+View may initiate communications with [Controller](Controller.py) in responce to user generated events such as menu presses, button presses, or mouse click or keyboard events.
+
+
 
