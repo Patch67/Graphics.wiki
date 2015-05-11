@@ -6,3 +6,4 @@ Controller.title depends upon Model.dirty to tell it when the data has changed a
 
 Model holds a single [Graph](Graph.py).Group class which is a group containing all graphics objects of all types.
 
+Model can never talk directly to [View](View.py) model never initiates communications with [Controller](Controller.py).  It is simply told by [Controller](Controller.py)what to change something or is told to fetch some data.
