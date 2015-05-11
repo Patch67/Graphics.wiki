@@ -5,5 +5,7 @@ Various commands and events are registered and bound.  Command buttons and menus
 
 View may initiate communications with [Controller](Controller.py) in responce to user generated events such as menu presses, button presses, or mouse click or keyboard events.
 
+View can never communicate with Model directly it must initiate communications with [Model](Model.py) first which may then access the [Model](Model.py).
+
 
 
