@@ -1,4 +1,4 @@
-Canvas is a tkinter widget that is a sub class of frame.
+Canvas is a [tkinter](tkinter) widget that is a sub class of frame.
 It adds graphics capabilities to frame.
 Graphics elements are added to Canvas by means of create method.
 id = canvas.create_line(x0,y0,x1,y1)
