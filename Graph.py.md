@@ -12,7 +12,7 @@ So to display the entire model you could simply call main.show(). Job done!
 **MVC**
 
 There is a strong temptation to start putting display code in here, i.e. show
-but according to MVC display stuff goes into the View part not the Model part.
+but according to [MVC](MVC) display stuff goes into the View part not the Model part.
 You can put the *save* stuff here but not the *display* stuff.
 
 **abc**
