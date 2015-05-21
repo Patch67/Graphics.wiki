@@ -10,11 +10,11 @@
 * Snap to rectangle end points and mid points
 * Circle and Rectangle snap to square
 * Snap to horizontal and vertical
+* Snap markers; use different markers for different snaps, i.e. end point, mid point, centres, squares.
 
 #####To Do
 * Snap to circle centre and quadrants
 * Snap to in-line points both horizontal and vertical
-* Snap markers; use different markers for different snaps, i.e. end point, mid point, centres, squares.
 * Add Polyline Graphics.
 
 
