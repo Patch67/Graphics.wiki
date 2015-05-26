@@ -12,12 +12,12 @@
 * Snap to horizontal and vertical
 * Snap markers; use different markers for different snaps, i.e. end point, mid point, centres, squares.
 * Snap to circle centre
-
-#####To Do
-* Snap to circle quadrants
 * Snap to in-line points both horizontal and vertical
 * Add Polyline Graphics.
 
+#####To Do
+* Snap to circle quadrants
+* Full Application test suite
 
 [Pre Release Checklist](Pre Release Checklist)
 
