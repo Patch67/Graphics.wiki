@@ -20,8 +20,8 @@
 #####To Do
 * Circle and Rectangle snap to square
 * Full Application test suite
-* Fix inline snaps for vertical and horizontal matches
-* Add inline snaps for rectangles, circles and polylines
+* ~~Fix inline snaps for vertical and horizontal matches~~ Postponed to [Version 0.2](Version 0.2)
+* ~~Add inline snaps for rectangles, circles and polylines~~ Postponed to [Version 0.2](Version 0.2)
 
 [Pre Release Checklist](Pre Release Checklist)
 
