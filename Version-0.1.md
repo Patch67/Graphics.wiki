@@ -4,15 +4,17 @@
 * Draw Line
 * Draw Circle
 * Draw Rectangle
+* Draw Polylines
 * Save drawing
 * Load drawing
 * Snap to line end points and mid point
 * Snap to rectangle end points and mid points
+* Snap to circle centre and quadrants
+* Snap to Polyline end points and mid points
 * Snap to horizontal and vertical
 * Snap markers; use different markers for different snaps, i.e. end point, mid point and centres
-* Snap to circle centre and quadrants
 * Snap to in-line points, horizontal, vertical and both
-* Add Polylines
+
 
 
 #####To Do
