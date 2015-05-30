@@ -14,17 +14,18 @@
 * Snap to horizontal and vertical
 * Snap markers; use different markers for different snaps, i.e. end point, mid point and centres
 * Snap to in-line points, horizontal, vertical and both
-
+* Full Application test suite
 
 
 #####To Do
-* Circle and Rectangle snap to square
-* Full Application test suite
+* ~~Circle and Rectangle snap to square~~Postponed to [Version 0.2](Version 0.2)
 * ~~Fix inline snaps for vertical and horizontal matches~~ Postponed to [Version 0.2](Version 0.2)
 * ~~Add inline snaps for rectangles, circles and polylines~~ Postponed to [Version 0.2](Version 0.2)
 
 [Pre Release Checklist](Pre Release Checklist)
 
+#####Stutus
+Version 0.1 Alpha Released 30th May 2015
 [Version 0.2](Version 0.2)
 
 
