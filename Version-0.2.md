@@ -1,7 +1,7 @@
 ### Version 0.2
 ####Requirements
-* Keyboard input
-* Multiple input methods, i.e. circle (Radius, Centre) (bounding rectangle) (2 point)
+* Keyboard input; 9.99, 9.99 | @9.99, 9.99 | angle, distance
+* Multiple input methods, i.e. circle (Radius, Centre), (bounding rectangle) (as is) and 3 point.
 * Select
 * Delete
 * Cut
@@ -9,6 +9,8 @@
 * Paste
 * Snap to Grid
 * Show Grid
+* Guides
+* Inline guides. This is a postponed requirement of Version 0.1
 * Pan
 * Zoom In, Out, Extents, Full
 
