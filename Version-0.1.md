@@ -19,6 +19,8 @@
 * Snap to circle quadrants
 * Full Application test suite
 
+#####Postponed
+
 [Pre Release Checklist](Pre Release Checklist)
 
 [Version 0.2](Version 0.2)
