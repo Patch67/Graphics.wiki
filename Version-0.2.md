@@ -2,7 +2,7 @@
 ####Requirements
 * Keyboard input; 9.99, 9.99 | @9.99, 9.99 | angle, distance
 * Multiple input methods, i.e. circle (Radius, Centre), (bounding rectangle) (as is) and 3 point.
-* Select.  See [Pick](Pick) for discussion page
+* Select.  See [Select](select) for discussion page
 * Delete
 * Cut
 * Copy
