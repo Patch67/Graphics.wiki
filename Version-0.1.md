@@ -19,13 +19,18 @@
 
 #####To Do
 * ~~Circle and Rectangle snap to square~~Postponed to [Version 0.2](Version 0.2)
-* ~~Fix inline snaps for vertical and horizontal matches~~ Postponed to [Version 0.2](Version 0.2)
-* ~~Add inline snaps for rectangles, circles and polylines~~ Postponed to [Version 0.2](Version 0.2)
+* ~~Fix inline snaps for vertical and horizontal matches~~ Postponed to [Version 0.3](Version 0.3)
+* ~~Add inline snaps for rectangles, circles and polylines~~ Postponed to [Version 0.3](Version 0.3)
 
 [Pre Release Checklist](Pre Release Checklist)
 
-#####Stutus
+#####Status
 Version 0.1 Alpha Released 30th May 2015
+
+#####Versions
+[Version 0.1](Version 0.1)
+
 [Version 0.2](Version 0.2)
 
+[Version 0.3](Version 0.3)
 
