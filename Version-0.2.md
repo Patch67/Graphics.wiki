@@ -10,6 +10,7 @@
 * Zoom In, Out, Extents, Full
 
 #####Completed
+* Added specific code for pure circles, renamed existing code ovals.
 
 #####To Do
 
