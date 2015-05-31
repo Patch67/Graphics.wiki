@@ -1,6 +1,6 @@
 #####Use Case
 
-There will be 2 ways to select objects in this release; either [pick](Select#pick) or selection box.
+There will be 2 ways to select objects in this release; either [pick](Select#pick) or [selection box](Select#selection box).
 
 #####Pick
 This will require each graphics object to have a pick method ...
