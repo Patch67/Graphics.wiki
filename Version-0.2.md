@@ -6,10 +6,6 @@
 * Cut
 * Copy
 * Paste
-* Snap to Grid
-* Show Grid
-* Guides
-* Inline guides. This is a postponed requirement of Version 0.1
 * Pan
 * Zoom In, Out, Extents, Full
 
