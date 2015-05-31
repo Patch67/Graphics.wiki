@@ -40,8 +40,8 @@ Once the selection list has multiple elements it's context menu can be set to th
 If all the items in the selection list are the same type then you could edit common properties, for example if all the elements were text then you could change all font sizes to the same value.
 
 ####Implementation
-Implement Selection Box.See issue blah
-Implement Pick. See issue blah blah
+* Implement Selection Box.See issue blah
+* Implement Pick. See issue blah blah
 
 ####History
 Select was first added in [Version 0.2](Version 0.2)
