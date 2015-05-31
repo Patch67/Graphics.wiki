@@ -1,12 +1,14 @@
 #####Use Case
 Once is Select mode the user can : -
 
-* Click on individual graphics objects [pick](Select#pick) to select a single object.  Note: This will remove all previous items from the selection list.
-* Click and Drag to create a [selection box](Select#selection-box) and to select every graphics object within the box.  Note: This will remove all previous items from the selection list.
+* Click on individual graphics objects [pick](Select#pick) to select a single object.  Note: This will remove all previous items from the [selection list](Select#selection-list).
+* Click and Drag to create a [selection box](Select#selection-box) and to select every graphics object within the box.  Note: This will remove all previous items from the [selection list](Select#selection-list).
 
 The Shift key can be used as a modifier on the above operations
-* Shift Click will add objects to the selection list.
-* Control Click on individual graphics objects to add them to the selection list or to remove them if already present.
+* Shift Click will [pick](Select#pick) objects to add the [selection list](Select#selection-list).
+* Control Click will add them to the [selection list](Select#selection-list) or to remove them if already present.
+* Shift Click Drag will add the objects within the selection box to the [selection list](Select#selection-list).
+* Control Click Drag should add the objects within the selection box to the [selection list](Select#selection-list) and remove any objects already in the [selection list](Select#selection-list).
 
 #####Pick
 This will require each graphics object to have a pick method ...
