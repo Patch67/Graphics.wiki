@@ -32,6 +32,16 @@ This is made much easier as the lines are either horizontal or vertical.
 
 This will require each graphics object to have a bounding box and a method to decide if that bounding box is within the selection box.
 
+_Left Click or Left Release that is the question._
+So far everything I've done has been based on Left clicks. But now I've come to implement a Selection Box I find the most intuitive way to do it is to drag the box with the left mouse button held down.
+
+This raises an interesting situation because there are now three interesting events, not just one.
+1) control.cmd_left_click(x, y)  # start sequence
+2) control.cmd_left_drag(x, y)  # multiple occurences
+3) control.cmd_left_release(x, y)  # end sequence
+
+
+
 
 ####Selection List
 This will be a list containing references to the selected graphics objects.
