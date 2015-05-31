@@ -1,16 +1,17 @@
-#####Use Case
+####Use Case
 Once is Select mode the user can : -
 
 * Click on individual graphics objects [pick](Select#pick) to select a single object.  Note: This will remove all previous items from the [selection list](Select#selection-list).
 * Click and Drag to create a [selection box](Select#selection-box) and to select every graphics object within the box.  Note: This will remove all previous items from the [selection list](Select#selection-list).
 
-The Shift key can be used as a modifier on the above operations
+The Shift and Control keys can be used as modifiers to the above operations
 * Shift Click will [pick](Select#pick) objects to add the [selection list](Select#selection-list).
 * Control Click will add them to the [selection list](Select#selection-list) or to remove them if already present.
-* Shift Click Drag will add the objects within the selection box to the [selection list](Select#selection-list).
-* Control Click Drag should add the objects within the selection box to the [selection list](Select#selection-list) and remove any objects already in the [selection list](Select#selection-list).
+* Shift Click Drag will add the objects within the [selection box](Select#selection-box) to the [selection list](Select#selection-list).
+* Control Click Drag should add the objects within the [selection box](Select#selection-box) to the [selection list](Select#selection-list) and remove any objects already in the [selection list](Select#selection-list).
+*I don't see this as a useful feature.*
 
-#####Pick
+####Pick
 This will require each graphics object to have a pick method ...
 graph.pick(v, d):
 
@@ -18,14 +19,23 @@ Where v is a vector corresponding to the mouse click and d is the allowable dist
 
 Note that v and d at present are screen space but when we implement pan and zoom they will both need transforming to world space.
 
-#####Selection Box
+__Circle.Pick__ is complete.
+Compare the distance between the click and the centre of the circle to the radius.  if the difference between the two is less than the given pick distance then we have picked it.
+
+__Rectangle.Pick__ is complete.
+Look at each line in turn to see if the click was near to it.
+This is made much easier as the lines are either horizontal or vertical.
+
+*This method will not work if the rectangle is rotated.*
+
+####Selection Box
 
 This will require each graphics object to have a bounding box and a method to decide if that bounding box is within the selection box.
 
 
-#####Selection List
+####Selection List
 This will be a list containing references to the selected graphics objects.
 Any object in the selection list will be draw in a different way, i.e. dotted line or coloured line to indicate they are selected.
 
-#####History
+####History
 Select was first added in [Version 0.2](Version 0.2)
