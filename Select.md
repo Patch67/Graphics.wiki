@@ -37,7 +37,7 @@ This will require each graphics object to have a bounding box and a method to de
 This will be a list containing references to the selected graphics objects.
 Any object in the selection list will be draw in a different way, i.e. dotted line or coloured line to indicate they are selected.
 Once the selection list has multiple elements it's context menu can be set to the basic editing options such as Cut, Copy, Paste, Delete, Move, etc.
-
+If all the items in the selection list are the same type then you could edit common properties, for example if all the elements were text then you could change all font sizes to the same value.
 
 ####History
 Select was first added in [Version 0.2](Version 0.2)
