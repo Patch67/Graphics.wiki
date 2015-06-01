@@ -1,4 +1,6 @@
 ####Use Case
+A user could also press [Ctrl]A for Select All.
+
 Once is Select mode the user can : -
 
 * Click on individual graphics objects [pick](Select#pick) to select a single object.  Note: This will remove all previous items from the [selection list](Select#selection-list).
