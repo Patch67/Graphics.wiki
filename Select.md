@@ -11,6 +11,9 @@ The Shift and Control keys can be used as modifiers to the above operations
 * Control Click Drag should add the objects within the [selection box](Select#selection-box) to the [selection list](Select#selection-list) and remove any objects already in the [selection list](Select#selection-list).
 *I don't see this as a useful feature.*
 
+######Update: 01/06/2015
+I am going to add a subcommand to SELECT; SELECT ... BOX.  This will be triggered by the user pressing the B key whilst in SELECT mode.  This will result in the next two left_clicks being interpreted as defining a [Selection Box](Select#selection-box).  Once this box is complete operations will resort to single pick mode. Pressing B again will allow another Selection box, etc. Pressing Escape whilst in Selection Box Mode will resort to single pick mode.
+
 ####Pick
 This will require each graphics object to have a pick method ...
 graph.pick(v, d):
