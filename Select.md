@@ -54,6 +54,9 @@ Any object in the selection list will be draw in a different way, i.e. dotted li
 Once the selection list has multiple elements it's context menu can be set to the basic editing options such as Cut, Copy, Paste, Delete, Move, etc.
 If all the items in the selection list are the same type then you could edit common properties, for example if all the elements were text then you could change all font sizes to the same value.
 
+#####Update: 2nd June 2015
+There is no need for a separate selection list.  Just add a selected boolean field to the Graph class from which all graphics elements derive.  This could be implemented as a property.  This then has implications when drawing the view.  The application will need to question whether the element is selected or not and draw the element in a different style to indicate if selected.  This also has implications for the way the code works.  Canvas elements are static, i.e. once created they stay there until removed.  Until now I have left them, as they are but when an item is selected it will need to be redrawn and that has problems as there is no direct link between the Model representation of the data and the Canvas visualisation.  It would be easiest to use something like canvas.delete(ALL) and then to redraw the entire model.
+
 ####Implementation
 * Implement Selection Box.  See [Issue 11: Implement Selection Box](https://github.com/Patch67/Graphics/issues/11)
 * Implement Pick. See issue blah blah
