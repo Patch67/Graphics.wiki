@@ -1,5 +1,5 @@
 ####Use Case
-A user could also press [Ctrl]A for Select All.
+A user could press [Ctrl]A for Select All and to press it again would deselect all.
 
 Once is Select mode the user can : -
 
