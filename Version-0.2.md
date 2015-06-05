@@ -20,6 +20,8 @@
 
 #####To Do
 
+#####Notes
+As the editing commands Select, Cut, Copy, Paste and Delete are so fundamental to the application I might release them as soon as they are finished, say Version 0.2a.  This will be a major release - the first really usable release.
 
 #####Status
 In development
