@@ -1,7 +1,7 @@
 ### Version 0.2
 ####Requirements
 * Multiple input methods, i.e. circle (Radius, Centre), (bounding rectangle) (as is) and 3 point.
-* Select All
+* Select All (See [Select](select))
 * [Select](select)
 * Delete
 * Cut
