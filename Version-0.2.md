@@ -12,9 +12,14 @@
 
 #####Completed
 * Added specific code for pure circles, renamed existing code ovals.
+* Display selected graphics elements differently to show they are selected.
+
+#####In Progress
+* Select All
+* Paste
 
 #####To Do
-* Display selected graphics elements differently to show they are selected.
+
 
 #####Status
 In development
