@@ -5,5 +5,3 @@ The Command class is used to mage mouse clicks, i.e. first, click, subsequent cl
 It coordinates the applications efforts to create graphics primitives by creating [Temp](Temp) object, updating it as the mouse moves, then ultimately destroying the temp object and creating a permanent record of the primitive in the [Model](Model).
 
 [MVC](MVC)
-
-[Another]()
