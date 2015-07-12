@@ -11,6 +11,7 @@ This is a Python based 2D vector drawing program.
 
 [Version 0.4](Version 0.4) - End of August 2015
 
+[Game Version](Game Version)
 
 There are two applications here; the graphics program [PyGraph](PyGraph) and the GUI generation program [GUIWikiPy](GUIWikiPy).
 
